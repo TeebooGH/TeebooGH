@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 # Hi everyone! 👋
 
-I'm Thibaud, from Paris. MSc Student @ Télécom SudParis, interested on energy commodities trading, math, machine learning and finance.
+I'm Thibaud, from Paris. MSc Student @ Télécom SudParis, interested in energy commodities trading, math, machine learning and finance.
 
 ## Projects
 
@@ -41,4 +41,7 @@ Quantitative Research & Machine Learning in Energy Trading:
 - Option theory and volatility modelling
 - Systematic trading strategies
 
-
+Hobbies: Working out, golfing, bouldering
+And I also am a former WCA (World Cube Association) European Record Holder in the Square-1 event (single time record of 5.17 seconds) !
+Fun fact: It's still the current French National Record, and it's been standing since 2 675 days (as of July, 5th 2026).
+Check my WCA profile out [here](https://www.worldcubeassociation.org/persons/2016OUTH01) !
