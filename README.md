@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <!--
 **TeebooGH/TeebooGH** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -41,7 +39,15 @@ Quantitative Research & Machine Learning in Energy Trading:
 - Option theory and volatility modelling
 - Systematic trading strategies
 
-Hobbies: Working out, golfing, bouldering
+**Hobbies**: 
+
+- Working out
+- Golfing
+- Bouldering
+
 And I also am a former WCA (World Cube Association) European Record Holder in the Square-1 event (single time record of 5.17 seconds) !
-Fun fact: It's still the current French National Record, and it's been standing since 2 675 days (as of July, 5th 2026).
+\
+__Fun fact:__ It's still the current French National Record, and it's been standing since 2 675 days (as of July, 5th 2026).
+
+
 Check my WCA profile out [here](https://www.worldcubeassociation.org/persons/2016OUTH01) !
