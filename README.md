@@ -14,3 +14,31 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+# Hi everyone! 👋
+
+I'm Thibaud, from Paris. MSc Student @ Télécom SudParis, interested on energy commodities trading, math, machine learning and finance.
+
+## Projects
+
+### `stochastix` (In Progress 🚧)
+
+A generic, vectorized Monte Carlo option pricing engine in Python, built around a strict separation of concerns between stochastic dynamics, discretization schemes, and payoff contracts.
+
+- Stochastic dynamics: Geometric Brownian Motion, Heston (stochastic volatility, correlated via Cholesky decomposition)
+- Discretization schemes: Euler-Maruyama, Milstein
+- Payoff contracts: European, Asian (path-average), and two path-dependent autocallable barrier structures (fixed double-barrier knockout, adaptive two-observation-window barrier)
+- Pricer: vectorized Monte Carlo estimator with standard error reporting
+- Fully tested: convergence to closed-form solutions, martingale property, Feller condition, put-call parity, deterministic edge-case validation on hand-built paths
+
+Check it out → [stochastix](https://github.com/TeebooGH/stochastix)
+
+## Interests
+
+Quantitative Research & Machine Learning in Energy Trading:
+
+- Energy commodities — Power, Natural Gas, Renewables
+- Option theory and volatility modelling
+- Systematic trading strategies
+
+
